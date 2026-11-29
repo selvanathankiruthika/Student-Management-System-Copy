@@ -76,6 +76,6 @@ The main objective of this project is to develop a simple and efficient platform
 ## 👩‍💻 Developed By
 Student Management System – Academic Web Development Project.
 
----
+Checkout the link for exploring the web based (Student Management System)project: https://selvanathankiruthika.github.io/Student-Management-System-Copy/
 
 ⭐ If you find this project useful, consider giving the repository a star!
