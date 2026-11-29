@@ -1,0 +1,350 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduManage - Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <h2>🎓 EduManage</h2>
+
+        <nav>
+            <a href="#" class="active">🏠 Dashboard</a>
+            <a href="#departments">🏢 Departments</a>
+            <a href="#students">👨‍🎓 Student Details</a>
+            <a href="#students">👨‍🎓 Student Information</a>
+         
+        </nav>
+
+        <div class="sidebar-bottom">
+            
+        </div>
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- HEADER -->
+        <header class="topbar">
+            <div>
+                <h1>Dashboard</h1>
+                <p>Welcome to Student Management System</p>
+            </div>
+            <div class="admin">👤 Admin</div>
+        </header>
+
+
+        <!-- DASHBOARD STATISTICS -->
+        <section class="stats">
+
+            <div class="stat-card">
+                <h3>Total Students</h3>
+                <h2 id="totalStudents">0</h2>
+                <p>Registered students</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Departments</h3>
+                <h2>16</h2>
+                <p>Available departments</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Attendance</h3>
+                <h2>--</h2>
+                <p>Not yet calculated</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Academic Year</h3>
+                <h2>2026-27</h2>
+                <p>Current academic year</p>
+            </div>
+
+        </section>
+
+
+        <!-- QUICK ACTIONS -->
+        <section class="section-card">
+
+            <h2>Quick Actions</h2>
+
+            <div class="quick-actions">
+                <a href="#students">➕ Add Student</a>
+                <a href="#attendance">📅 Manage Attendance</a>
+                <a href="#departments">🏢 View Departments</a>
+                <a href="#reports">📊 View Reports</a>
+            </div>
+
+        </section>
+
+
+        <!-- DEPARTMENT OVERVIEW -->
+        <section id="departments" class="section-card">
+
+            <h2>Department Overview</h2>
+            <p>Select a department to view its students.</p>
+
+            <div class="department-grid">
+
+                <button class="department-btn active" data-department="ALL">
+                    All Departments
+                </button>
+
+                <button class="department-btn" data-department="CSE">
+                    Computer Science and Engineering
+                    <span>CSE</span>
+                </button>
+
+                <button class="department-btn" data-department="ECE">
+                    Electronics and Communication Engineering
+                    <span>ECE</span>
+                </button>
+
+                <button class="department-btn" data-department="IT">
+                    Information Technology
+                    <span>IT</span>
+                </button>
+
+                <button class="department-btn" data-department="EEE">
+                    Electrical and Electronics Engineering
+                    <span>EEE</span>
+                </button>
+
+                <button class="department-btn" data-department="MECH">
+                    Mechanical Engineering
+                    <span>MECH</span>
+                </button>
+
+                <button class="department-btn" data-department="CIVIL">
+                    Civil Engineering
+                    <span>CIVIL</span>
+                </button>
+
+                <button class="department-btn" data-department="AIDS">
+                    Artificial Intelligence and Data Science
+                    <span>AIDS</span>
+                </button>
+
+                <button class="department-btn" data-department="AIML">
+                    Artificial Intelligence and Machine Learning
+                    <span>AIML</span>
+                </button>
+
+                <button class="department-btn" data-department="CYBER">
+                    Cyber Security
+                    <span>CYBER</span>
+                </button>
+
+                <button class="department-btn" data-department="CSBS">
+                    Computer Science and Business Systems
+                    <span>CSBS</span>
+                </button>
+
+                <button class="department-btn" data-department="BME">
+                    Biomedical Engineering
+                    <span>BME</span>
+                </button>
+
+                <button class="department-btn" data-department="BT">
+                    Biotechnology
+                    <span>BT</span>
+                </button>
+
+                <button class="department-btn" data-department="CHEM">
+                    Chemical Engineering
+                    <span>CHEM</span>
+                </button>
+
+                <button class="department-btn" data-department="AERO">
+                    Aeronautical Engineering
+                    <span>AERO</span>
+                </button>
+
+                <button class="department-btn" data-department="AUTO">
+                    Automobile Engineering
+                    <span>AUTO</span>
+                </button>
+
+                <button class="department-btn" data-department="AGRI">
+                    Agricultural Engineering
+                    <span>AGRI</span>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- STUDENT MANAGEMENT -->
+        <section id="students" class="section-card">
+
+            <h2>Student Management</h2>
+            <p>Register, update and manage student information.</p>
+
+            <div id="studentManagementArea">
+
+                <form id="studentForm" class="student-form">
+
+                    <h3 class="form-heading">
+                        Personal Information
+                    </h3>
+
+                    <input type="text" id="studentId"
+                        placeholder="Student ID" required>
+
+                    <input type="text" id="studentName"
+                        placeholder="Full Name" required>
+
+                    <input type="number" id="studentAge"
+                        placeholder="Age" min="1" required>
+
+                    <input type="date" id="studentDOB">
+
+                    <select id="studentGender">
+                        <option value="">Select Gender</option>
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                        <option value="Other">Other</option>
+                    </select>
+
+                    <select id="bloodGroup">
+                        <option value="">Select Blood Group</option>
+                        <option>A+</option>
+                        <option>A-</option>
+                        <option>B+</option>
+                        <option>B-</option>
+                        <option>O+</option>
+                        <option>O-</option>
+                        <option>AB+</option>
+                        <option>AB-</option>
+                    </select>
+
+
+                    <h3 class="form-heading">
+                        Academic Information
+                    </h3>
+
+                    <input type="text" id="registerNumber"
+                        placeholder="Register Number">
+
+                    <select id="studentDepartment" required>
+                        <option value="">Select Department</option>
+                        <option value="CSE">CSE</option>
+                        <option value="ECE">ECE</option>
+                        <option value="IT">IT</option>
+                        <option value="EEE">EEE</option>
+                        <option value="MECH">MECH</option>
+                        <option value="CIVIL">CIVIL</option>
+                        <option value="AIDS">AIDS</option>
+                        <option value="AIML">AIML</option>
+                        <option value="CYBER">CYBER</option>
+                        <option value="CSBS">CSBS</option>
+                        <option value="BME">BME</option>
+                        <option value="BT">BT</option>
+                        <option value="CHEM">CHEM</option>
+                        <option value="AERO">AERO</option>
+                        <option value="AUTO">AUTO</option>
+                        <option value="AGRI">AGRI</option>
+                    </select>
+
+                    <select id="academicYear">
+                        <option value="">Select Academic Year</option>
+                        <option>2026-2027</option>
+                        <option>2027-2028</option>
+                        <option>2028-2029</option>
+                        <option>2029-2030</option>
+                    </select>
+
+                    <select id="semester">
+                        <option value="">Select Semester</option>
+                        <option>Semester 1</option>
+                        <option>Semester 2</option>
+                        <option>Semester 3</option>
+                        <option>Semester 4</option>
+                        <option>Semester 5</option>
+                        <option>Semester 6</option>
+                        <option>Semester 7</option>
+                        <option>Semester 8</option>
+                    </select>
+
+                    <input type="text" id="section"
+                        placeholder="Section (A / B / C)">
+
+                    <input type="number" id="cgpa"
+                        placeholder="Current CGPA"
+                        min="0" max="10" step="0.01">
+
+
+                    <h3 class="form-heading">
+                        Contact Information
+                    </h3>
+
+                    <input type="email" id="studentEmail"
+                        placeholder="Student Email" required>
+
+                    <input type="tel" id="studentPhone"
+                        placeholder="Mobile Number">
+
+                    <textarea id="studentAddress"
+                        placeholder="Full Address"></textarea>
+
+
+                    <h3 class="form-heading">
+                        Parent / Guardian Information
+                    </h3>
+
+                    <input type="text" id="guardianName"
+                        placeholder="Parent / Guardian Name">
+
+                    <input type="tel" id="guardianPhone"
+                        placeholder="Parent Contact Number">
+
+                    <button type="submit" id="submitStudent">
+                        Add Student
+                    </button>
+
+                </form>
+
+
+                <!-- STUDENT TABLE -->
+
+                <h2>Student Details</h2>
+
+                <input type="text" id="searchInput"
+                    placeholder="Search by student name or ID">
+
+                <div class="table-container">
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Student ID</th>
+                                <th>Name</th>
+                                <th>Age</th>
+                                <th>Department</th>
+                                <th>Email</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="studentTable"></tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+       
